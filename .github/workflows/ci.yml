@@ -30,13 +30,16 @@ jobs:
           - ruby-version: "4.0"
             rails-version: "8.1"
             gemfile: gemfiles/rails_8_1.gemfile
+          - ruby-version: "4.1.0"
+            rails-version: "8.1"
+            gemfile: gemfiles/rails_8_1.gemfile
 
     steps:
       - name: Check out repository
         uses: actions/checkout@v5
 
       - name: Set up Ruby
-        uses: ruby/setup-ruby@v1
+        uses: ruby/setup-ruby@34b365e1e32b15356c6b9ac5c747c8bcfc9ffd5b # v1.353.0
         with:
           ruby-version: ${{ matrix.ruby-version }}
           bundler-cache: true

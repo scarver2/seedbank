@@ -58,7 +58,7 @@ will load the seeds in `db/seeds.rb`, `db/seeds/bar.seeds.rb` and `db/seeds/foo.
 Installation
 ============
 
-Seedbank supports maintained Ruby releases: Ruby 3.3, 3.4, and 4.0. Ruby 3.2
+Seedbank supports maintained Ruby releases: Ruby 3.3, 3.4, 4.0, and 4.1.0. Ruby 3.2
 and older are no longer supported as of the next Seedbank release.
 
 Seedbank supports Rails 8.0 and 8.1. Rails 7.2 and older are no longer
